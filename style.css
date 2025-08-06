@@ -1,0 +1,46 @@
+body {
+  background: #000;
+  color: #0f0;
+  font-family: monospace;
+  text-align: center;
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #111;
+  padding: 10px 20px;
+}
+
+#logo {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+}
+
+canvas {
+  background: #222;
+  border: 2px solid #0f0;
+  margin-top: 20px;
+}
+
+#mint {
+  margin-top: 10px;
+  padding: 10px;
+  background: #0f0;
+  color: black;
+  font-weight: bold;
+  border: none;
+  cursor: pointer;
+}
+
+#connect {
+  background: #0f0;
+  color: black;
+  border: none;
+  padding: 10px;
+  cursor: pointer;
+}
